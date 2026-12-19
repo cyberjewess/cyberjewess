@@ -1,13 +1,15 @@
-# hi, I'm cyberjewess 🤖
+# hello, world. i'm cyberjewess 🧿
 
-cyberjewess, bassist, Liberation Tech 🤖
+[esti.nyc](https://esti.nyc) · [bsky](https://bsky.app/profile/esti.nyc) · [insta](https://instagram.com/esti.nyc)
 
-I like technology that people can understand and own: self-hosted where it makes sense, easy to replace, and with humans making the decisions.
+there is so much potential for technology to decompose empire and empower everyday people everywhere. 
 
-## Liberation Tech 🤖
+in the age of AI, my philosophy is
+1. humanity first, always
+2. maintain excellent SDLC and engineering practices, as always
 
+## liberation tech 🤖💃🌱
+
+- [bushwickrobot.club](https://bushwickrobot.club): a liberation tech collective building real solutions for problems that local organizers face (est. 2026-12)
 - [rewild](https://github.com/the-crab-bucket/rewild): host a website from your own computer (early prototype)
 
-Also: senior software engineer by day, bass in a band.
-
-[esti.nyc](https://esti.nyc) · [@esti.nyc on Bluesky](https://bsky.app/profile/esti.nyc)
